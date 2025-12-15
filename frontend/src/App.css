@@ -1,34 +1,64 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Additional App Styles */
+.topic-card {
+    transition: all 0.2s ease;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.topic-card:hover {
+    transform: translateY(-4px);
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* Quiz type badges */
+.badge-easy {
+    @apply bg-emerald-100 text-emerald-700 border-emerald-300;
 }
 
-.App-link {
-    color: #61dafb;
+.badge-medium {
+    @apply bg-amber-100 text-amber-700 border-amber-300;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.badge-hard {
+    @apply bg-rose-100 text-rose-700 border-rose-300;
+}
+
+/* Loading spinner */
+.spinner {
+    border: 3px solid rgba(139, 92, 246, 0.2);
+    border-top-color: #8B5CF6;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Question type icons */
+.question-type-icon {
+    @apply w-8 h-8 rounded-lg flex items-center justify-center text-white text-sm font-bold;
+}
+
+/* Timer styles */
+.timer-ring {
+    transform: rotate(-90deg);
+    transform-origin: 50% 50%;
+}
+
+/* Result bars */
+.result-bar {
+    height: 8px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #34D399 0%, #8B5CF6 100%);
+    transition: width 0.5s ease-out;
+}
+
+/* History card hover */
+.history-card {
+    transition: all 0.2s ease;
+}
+
+.history-card:hover {
+    box-shadow: 6px 6px 0px 0px rgba(0,0,0,1);
+    transform: translateY(-2px);
 }
